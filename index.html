@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RuangSkill | Workshop dan Pelatihan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#beranda" class="logo">Ruang<span>Skill.</span></a>
+
+        <div class="menu">
+          <button class="nav-btn active" data-page="beranda">Beranda</button>
+          <button class="nav-btn" data-page="program">Program</button>
+          <button class="nav-btn" data-page="pendaftaran">Pendaftaran</button>
+          <button class="nav-btn" data-page="peserta">Data Peserta</button>
+          <button class="nav-btn" data-page="panduan">Panduan</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="beranda" class="page active-page">
+        <div class="hero">
+          <div class="hero-text">
+            <span class="badge">Belajar dan Berkembang</span>
+            <h1>
+              Tingkatkan Kemampuan,<br />
+              <span>Raih Peluang Baru.</span>
+            </h1>
+            <p>
+              Temukan berbagai program workshop dan pelatihan untuk
+              mengembangkan keterampilan serta mempersiapkan masa depanmu.
+            </p>
+            <button class="primary-btn" id="jelajahi">
+              Jelajahi Program →
+            </button>
+          </div>
+
+          <img src="image/banner.jpg" alt="Kegiatan workshop dan pelatihan" />
+        </div>
+
+        <div class="section-title">
+          <span class="badge">Program Pilihan</span>
+          <h2>Workshop dan Pelatihan</h2>
+          <p>Pilih program pelatihan sesuai minat dan kebutuhanmu.</p>
+        </div>
+
+        <div id="programBeranda" class="program-grid"></div>
+        <div class="statistics">
+          <div>
+            <h2>6</h2>
+            <p>Program Pelatihan</p>
+          </div>
+          <div>
+            <h2>100%</h2>
+            <p>Pendaftaran Online</p>
+          </div>
+          <div>
+            <h2>Praktis</h2>
+            <p>Materi Pembelajaran</p>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <h2>Kenapa RuangSkill?</h2>
+          <p>Belajar keterampilan baru dengan cara yang lebih mudah.</p>
+        </div>
+
+        <div class="benefits">
+          <article>
+            <span>01</span>
+            <h3>Materi Terarah</h3>
+            <p>Materi pelatihan disusun sesuai kebutuhan peserta.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Jadwal Terencana</h3>
+            <p>Pilih program sesuai jadwal yang tersedia.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Pendaftaran Mudah</h3>
+            <p>Daftar secara online tanpa proses yang rumit.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="program" class="page">
+        <div class="section-title">
+          <span class="badge">Pilihan Program</span>
+          <h2>Workshop dan Pelatihan</h2>
+          <p>Pilih program sesuai minat dan kebutuhanmu.</p>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="search"
+            id="cariProgram"
+            placeholder="Cari program pelatihan..."
+          />
+        </div>
+
+        <p id="statusAjax" role="status"></p>
+        <div id="daftarProgram" class="program-grid"></div>
+      </section>
+
+      <section id="pendaftaran" class="page">
+        <div class="section-title">
+          <h2>Pendaftaran Peserta</h2>
+          <p>Lengkapi formulir untuk mengikuti program pelatihan.</p>
+        </div>
+
+        <div class="registration-layout">
+          <article class="program-summary">
+            <span class="badge">Informasi Pendaftaran</span>
+            <h2>Mulai perjalanan belajarmu.</h2>
+            <p>
+              Pilih program yang ingin diikuti dan lengkapi data diri dengan
+              benar.
+            </p>
+
+            <hr />
+
+            <h3 id="ringkasanNama">Belum memilih program</h3>
+            <p id="ringkasanMateri">
+              Materi akan ditampilkan setelah program dipilih.
+            </p>
+            <p id="ringkasanJadwal"></p>
+            <h3 id="ringkasanBiaya"></h3>
+
+            <small
+              >Pendaftaran ini merupakan simulasi dan tidak memproses
+              pembayaran.</small
+            >
+          </article>
+
+          <form id="formDaftar" novalidate>
+            <h3>Data Diri Peserta</h3>
+
+            <label for="nama">Nama Lengkap *</label>
+            <input
+              type="text"
+              id="nama"
+              placeholder="Masukkan nama lengkap"
+              required
+            />
+
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="contoh@email.com"
+              required
+            />
+
+            <label for="telepon">Nomor Telepon *</label>
+            <input
+              type="tel"
+              id="telepon"
+              placeholder="08xxxxxxxxxx"
+              required
+            />
+
+            <label for="pilihanProgram">Program Pelatihan *</label>
+            <select id="pilihanProgram" required>
+              <option value="">Pilih program</option>
+            </select>
+
+            <label for="alasan">Alasan Mengikuti Pelatihan *</label>
+            <textarea
+              id="alasan"
+              rows="4"
+              placeholder="Tuliskan alasan mengikuti pelatihan"
+              required
+            ></textarea>
+
+            <div id="pesan" role="status"></div>
+
+            <button type="submit" class="primary-btn full">
+              Daftar Sekarang
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section id="peserta" class="page">
+        <div class="section-title">
+          <h2>Data Peserta</h2>
+          <p>Daftar peserta yang telah melakukan pendaftaran.</p>
+        </div>
+
+        <div class="table-container">
+          <div class="table-top">
+            <h3>Total Peserta: <span id="totalPeserta">0</span></h3>
+            <input
+              type="search"
+              id="cariPeserta"
+              placeholder="Cari nama peserta..."
+            />
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Nama</th>
+                  <th>Email</th>
+                  <th>Telepon</th>
+                  <th>Program</th>
+                  <th>Biaya</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="tabelPeserta"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="panduan" class="page">
+        <div class="section-title">
+          <h2>Panduan dan Informasi</h2>
+          <p>Informasi yang perlu diketahui sebelum mendaftar.</p>
+        </div>
+
+        <div class="faq-container">
+          <article class="faq">
+            <button class="faq-question">
+              Bagaimana cara mendaftar? <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Pilih program pelatihan, isi formulir pendaftaran dengan lengkap,
+              kemudian klik Daftar Sekarang.
+            </div>
+          </article>
+
+          <article class="faq">
+            <button class="faq-question">
+              Apakah semua program berbayar? <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Tidak. Program Public Speaking tersedia secara gratis. Biaya
+              program lainnya dapat dilihat pada menu Program.
+            </div>
+          </article>
+
+          <article class="faq">
+            <button class="faq-question">
+              Apakah pemula boleh mengikuti pelatihan? <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Boleh. Seluruh program dapat diikuti oleh peserta pemula yang
+              ingin mengembangkan keterampilan.
+            </div>
+          </article>
+
+          <article class="faq">
+            <button class="faq-question">
+              Bagaimana melihat data pendaftaran? <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Buka menu Data Peserta untuk melihat data yang berhasil
+              didaftarkan.
+            </div>
+          </article>
+
+          <article class="faq">
+            <button class="faq-question">
+              Bagaimana membatalkan pendaftaran? <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Buka menu Data Peserta, kemudian klik tombol Hapus pada data
+              pendaftaran yang ingin dibatalkan.
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <h2>Ruang<span>Skill.</span></h2>
+        <p>Ruang belajar untuk mengembangkan kemampuan.</p>
+      </div>
+
+      <div>
+        <p>Proyek UAS Pemrograman Web 1</p>
+        <p>Anggi Kurnia | 241091700148</p>
+        <p>Universitas Pamulang Kampus Serang</p>
+      </div>
+    </footer>
+
+    <div id="toast" role="status"></div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

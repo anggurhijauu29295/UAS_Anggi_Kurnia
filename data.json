@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "nama": "Workshop Desain Grafis",
+    "kategori": "Desain",
+    "deskripsi": "Belajar membuat desain visual yang menarik dan kreatif.",
+    "materi": "Dasar desain, kombinasi warna, tipografi, Canva, dan pembuatan poster.",
+    "jadwal": "Senin, 09.00 - 12.00 WIB",
+    "durasi": "3 Jam",
+    "biaya": 50000,
+    "gambar": "image/desain.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Pelatihan Microsoft Office",
+    "kategori": "Perkantoran",
+    "deskripsi": "Meningkatkan keterampilan pengolahan dokumen dan data.",
+    "materi": "Microsoft Word, rumus dasar Excel, dan pembuatan presentasi PowerPoint.",
+    "jadwal": "Selasa, 10.00 - 12.00 WIB",
+    "durasi": "2 Jam",
+    "biaya": 35000,
+    "gambar": "image/office.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Workshop Web Programming",
+    "kategori": "Teknologi",
+    "deskripsi": "Mempelajari dasar pembuatan website interaktif.",
+    "materi": "HTML, CSS, JavaScript, dan praktik pembuatan halaman website.",
+    "jadwal": "Rabu, 09.00 - 12.00 WIB",
+    "durasi": "3 Jam",
+    "biaya": 75000,
+    "gambar": "image/web.jpg"
+  },
+  {
+    "id": 4,
+    "nama": "Pelatihan Digital Marketing",
+    "kategori": "Bisnis",
+    "deskripsi": "Mengenal strategi pemasaran melalui media digital.",
+    "materi": "Strategi media sosial, pembuatan konten, branding, dan promosi digital.",
+    "jadwal": "Kamis, 13.00 - 15.00 WIB",
+    "durasi": "2 Jam",
+    "biaya": 50000,
+    "gambar": "image/marketing.jpg"
+  },
+  {
+    "id": 5,
+    "nama": "Workshop Public Speaking",
+    "kategori": "Komunikasi",
+    "deskripsi": "Melatih kemampuan berbicara dan meningkatkan kepercayaan diri.",
+    "materi": "Teknik komunikasi, bahasa tubuh, penguasaan audiens, dan praktik presentasi.",
+    "jadwal": "Jumat, 09.00 - 11.00 WIB",
+    "durasi": "2 Jam",
+    "biaya": 0,
+    "gambar": "image/speaking.jpg"
+  },
+  {
+    "id": 6,
+    "nama": "Workshop Fotografi",
+    "kategori": "Kreatif",
+    "deskripsi": "Mempelajari teknik pengambilan foto yang menarik.",
+    "materi": "Komposisi foto, pencahayaan, pengaturan kamera, dan editing dasar.",
+    "jadwal": "Sabtu, 10.00 - 13.00 WIB",
+    "durasi": "3 Jam",
+    "biaya": 60000,
+    "gambar": "image/fotografi.jpg"
+  }
+]
