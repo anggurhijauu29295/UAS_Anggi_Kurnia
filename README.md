@@ -84,23 +84,26 @@ fotografi.jpg
 
 ### Halaman Beranda
 
-![Beranda](image/ss-beranda.png)
+<img width="1741" height="911" alt="Cuplikan layar 2026-12-19 213142" src="https://github.com/user-attachments/assets/1f87dd5a-3c93-4fd9-9cd8-0cb6595eee69" />
+
 
 ### Halaman Program
 
-![Program](image/ss-program.png)
+<img width="1697" height="920" alt="Cuplikan layar 2026-12-19 213201" src="https://github.com/user-attachments/assets/563e47a8-0887-442d-918a-7af64ec75f62" />
 
 ### Halaman Pendaftaran
 
-![Pendaftaran](image/ss-pendaftaran.png)
+<img width="1535" height="902" alt="Cuplikan layar 2026-12-19 213303" src="https://github.com/user-attachments/assets/08fdca4e-701f-45e5-b2b5-28973ce760e9" />
+
 
 ### Halaman Data Peserta
+<img width="1831" height="910" alt="Cuplikan layar 2026-12-19 213328" src="https://github.com/user-attachments/assets/31cf46d4-bdaf-4481-bf95-0d41d5281f45" />
 
-![Data Peserta](image/ss-peserta.png)
 
 ### Halaman Panduan
 
-![Panduan](image/ss-panduan.png)
+<img width="1780" height="903" alt="Cuplikan layar 2026-12-19 213343" src="https://github.com/user-attachments/assets/5e551675-4359-4fcc-ae85-3d56a86325a2" />
+
 
 ## Tautan Website
 [
