@@ -103,8 +103,8 @@ fotografi.jpg
 ![Panduan](image/ss-panduan.png)
 
 ## Tautan Website
-
-Tautan GitHub Pages: Belum dipublikasikan.
+[
+Tautan GitHub Pages: Belum dipublikasikan.](https://anggurhijauu29295.github.io/UAS_Anggi_Kurnia/)
 
 ## Video Tutorial
 
