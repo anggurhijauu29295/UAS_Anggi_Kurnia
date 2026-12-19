@@ -111,7 +111,7 @@ Tautan GitHub Pages: Belum dipublikasikan.](https://anggurhijauu29295.github.io/
 
 ## Video Tutorial
 
-Tautan video tutorial: Belum diunggah.
+[Tautan video tutorial: Belum diunggah.](https://youtu.be/e_5Z7mJhhyM)
 
 ## Pengembang
 
