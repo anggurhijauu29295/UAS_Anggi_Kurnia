@@ -105,13 +105,13 @@ fotografi.jpg
 <img width="1780" height="903" alt="Cuplikan layar 2026-12-19 213343" src="https://github.com/user-attachments/assets/5e551675-4359-4fcc-ae85-3d56a86325a2" />
 
 
-## Tautan Website
-[
-Tautan GitHub Pages: Belum dipublikasikan.](https://anggurhijauu29295.github.io/UAS_Anggi_Kurnia/)
+## Link Website
+
+[Klik untuk membuka Website RuangSkill](https://anggurhijauu29295.github.io/UAS_Anggi_Kurnia/)
 
 ## Video Tutorial
 
-[Tautan video tutorial: Belum diunggah.](https://youtu.be/e_5Z7mJhhyM)
+[Klik untuk menonton Video Tutorial RuangSkill](LINK_YOUTUBE)
 
 ## Pengembang
 
